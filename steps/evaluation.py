@@ -4,6 +4,11 @@ from zenml import step
 
 
 @step
-def model_train_step(df: pd.DataFrame, target_column: str) -> dict:
+def evaluate_model(df: pd.DataFrame) -> None:
+    """
+    Evaluates the trained model on the ingested data
+    Args: 
+        df (pd.DataFrame): The ingested data
+    """
     
     pass

@@ -4,7 +4,7 @@ from zenml import step
 
 
 @step
-def model_train_step(df: pd.DataFrame, target_column: str) -> dict:
+def train_model(df: pd.DataFrame) -> None:
     """
     Trains a simple model on the input DataFrame.
 

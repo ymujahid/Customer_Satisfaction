@@ -3,7 +3,7 @@ import pandas as pd
 from zenml import step
 
 @step
-def clean_data_step(df: pd.DataFrame) -> pd.DataFrame:
+def clean_df(df: pd.DataFrame) -> None:
     """
     Cleans the input DataFrame by handling missing values and removing duplicates.
 
